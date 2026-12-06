@@ -316,3 +316,7 @@ Bu proje MIT lisansı altındadır. GÖKBÖRÜ vizyonuna katkıda bulunmak istey
 [Team Website](https://gokboru.tech) | [TwitterX](https://x.com/gokboru_sotm) | [LinkedIn](https://linkedin.com/company/gokboru)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
