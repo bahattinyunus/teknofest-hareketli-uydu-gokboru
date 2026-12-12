@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-hareketli-uydu-gokboru`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -6,7 +10,7 @@
 
 <div align="center">
 
-[![GÖKBÖRÜ SOTM Banner](assets/banner.png)](https://github.com/bahattinyunus/teknofest_hareketli_uydu_terminali)
+[![GÖKBÖRÜ SOTM Banner](assets/banner.png)](https://github.com/bahattinyunus/teknofest-hareketli-uydu-gokboru)
 
 # 🐺 GÖKBÖRÜ MOBİL SİSTEMLER
 ##<p align="center">
