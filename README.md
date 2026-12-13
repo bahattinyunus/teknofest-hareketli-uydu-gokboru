@@ -141,7 +141,7 @@ graph TD
 
 ---
 
-## � SoTM Telemetri Yapısı | SoTM Telemetry Structure
+##  SoTM Telemetri Yapısı | SoTM Telemetry Structure
 
 GÖKBÖRÜ, yarışma yer istasyonuyla **ikili (binary)** formatta haberleşir. Paket yapısı, düşük gecikme ve yüksek veri yoğunluğu için optimize edilmiştir.
 
@@ -176,7 +176,7 @@ python analysis/simulations/performance_stats.py mission_log_xxxx.csv
 
 ---
 
-## � İleri Mühendislik Özellikleri | Advanced Engineering Features
+##  İleri Mühendislik Özellikleri | Advanced Engineering Features
 
 Bu proje, standart bir kontrol sisteminin ötesine geçerek aşağıdaki "Arşa Çıkış" seviyesi özellikleri sunar:
 
